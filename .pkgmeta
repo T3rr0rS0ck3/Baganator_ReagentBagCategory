@@ -5,3 +5,7 @@ ignore:
   - Media/logo.png
   - README.md
   - CURSEFORGE.md
+
+required-dependencies:
+  - baganator
+  - syndicator
